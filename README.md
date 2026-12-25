@@ -11,8 +11,6 @@ Python User Agents
 Installation
 ------------
 
-![Build status](https://secure.travis-ci.org/selwin/python-user-agents.png)
-
 `user-agents` is hosted on [PyPI](http://pypi.python.org/pypi/user-agents/) and can be installed as such:
 
     pip install pyyaml ua-parser user-agents
