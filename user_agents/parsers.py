@@ -55,10 +55,25 @@ TABLET_DEVICE_BRANDS = (
     'Generic_Android_Tablet',
 )
 
-# Tablet names, used when nothing else tells phones and tablets apart
+# Tablet names and model numbers, used when nothing else tells phones and
+# tablets apart
 ANDROID_TABLET_PATTERN = re.compile(
-    r'\b(?:SM-[TPX]\d|GT-P\d|KF[A-Z]{2,}|Nexus (?:7|9|10)\b|Pixel (?:C\b|Tablet))'
-    r'|tab|pad(?!fone)',
+    r'tab|(?<!cool)pad(?!fone|[mt]00)|\b(?:'
+    r'SM-[TPX]\d|GT-P\d|GT-N(?:51|80)\d\d'  # Samsung
+    r'|KF[A-Z]{2,}|Kindle'  # Amazon
+    r'|Nexus (?:7|9|10)\b|Pixel (?:C\b|Tablet)'  # Google
+    r'|TB-?(?:X?\d|[JPQ])|YT-?\d|YB1-|Yoga'  # Lenovo
+    r'|[A-Z\d]{3,5}-W\d\d\b|M2-[8A]'  # Huawei
+    r'|(?:AGR|AGS|BAH|BTV|BZT|CMR|JDN|KOB|SCM|SHT)\d?-'  # Huawei
+    r'|LG-V\d{3}'
+    r'|[AB][13]-[A\d]\d\d?'  # Acer
+    r'|SGP\d'  # Sony
+    r'|MZ\d{3}|Xoom'  # Motorola
+    r'|OPD\d'  # Oppo
+    r'|RCT\d'  # RCA
+    r'|PM[PT]\d'  # Prestigio
+    r'|MIDC?-?\d'  # Many smaller brands
+    r')',
     re.IGNORECASE
 )
 

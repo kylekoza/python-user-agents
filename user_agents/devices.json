@@ -349,6 +349,78 @@
         "ua_string": "Dalvik/2.1.0 (Linux; U; Android 14; Pixel Tablet Build/UP1A.231105.003)",
         "str": "Pixel Tablet / Android 14 / Android 14"
     },
+    "dalvik_lenovo_tb": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 10; Lenovo TB-X606F Build/QP1A.190711.020)",
+        "str": "Lenovo TB-X606F / Android 10 / Android 10"
+    },
+    "dalvik_huawei_wifi_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 8.0.0; AGS2-W09 Build/HUAWEIAGS2-W09)",
+        "str": "AGS2-W09 / Android 8.0.0 / Android 8.0.0"
+    },
+    "dalvik_huawei_lte_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 7.0; BAH-L09 Build/HUAWEIBAH-L09)",
+        "str": "BAH-L09 / Android 7.0 / Android 7.0"
+    },
+    "dalvik_lg_g_pad": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 5.0.2; LG-V500 Build/LRX22G)",
+        "str": "LG-V500 / Android 5.0.2 / Android 5.0.2"
+    },
+    "dalvik_oppo_pad": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 13; OPD2203 Build/TP1A.220905.001)",
+        "str": "OPD2203 / Android 13 / Android 13"
+    },
+    "dalvik_coolpad": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/1.6.0 (Linux; U; Android 4.4.2; Coolpad8720Q Build/KOT49H)",
+        "str": "Coolpad8720Q / Android 4.4.2 / Android 4.4.2"
+    },
+    "dalvik_oppo_find_x": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 8.1.0; PADM00 Build/OPM1.171019.026)",
+        "str": "PADM00 / Android 8.1.0 / Android 8.1.0"
+    },
+    "dalvik_samsung_w2013": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/1.6.0 (Linux; U; Android 4.0.4; SCH-W2013 Build/IMM76D)",
+        "str": "Samsung SCH-W2013 / Android 4.0.4 / Android 4.0.4"
+    },
     "samsung_wave_ii": {
         "is_bot": false,
         "is_mobile": true,
