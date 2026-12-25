@@ -268,6 +268,87 @@
         "ua_string": "Mozilla/5.0 (Linux; Android 4.4.2; en-gb; SAMSUNG SM-G900F Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Version/1.6 Chrome/28.0.1500.94 Mobile Safari/537.36",
         "str": "SAMSUNG SM-G900F / Android 4.4.2 / Chrome Mobile 28.0.1500"
     },
+    "dalvik_galaxy_s6": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 6.0.1; SM-G920T Build/MMB29K)",
+        "str": "Samsung SM-G920T / Android 6.0.1 / Android 6.0.1"
+    },
+    "dalvik_galaxy_s4_mini": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/1.6.0 (Linux; U; Android 4.4.4; GT-I9195I Build/KTU84P)",
+        "str": "Samsung GT-I9195I / Android 4.4.4 / Android 4.4.4"
+    },
+    "dalvik_huawei_p30": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 10; ELE-L29 Build/HUAWEIELE-L29)",
+        "str": "ELE-L29 / Android 10 / Android 10"
+    },
+    "dalvik_nexus_5": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 5.1; Google Nexus 5 - 5.1.0 - API 22 - 1080x1920 Build/LMY47D)",
+        "str": "Google Nexus 5 - 5.1.0 - API 22 - 1080x1920 / Android 5.1 / Android 5.1"
+    },
+    "dalvik_padfone": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS PadFone S Build/LRX21V)",
+        "str": "Asus PadFone S / Android 5.0 / Android 5.0"
+    },
+    "dalvik_galaxy_tab": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 9; SM-T820 Build/PPR1.180610.011)",
+        "str": "Samsung SM-T820 / Android 9 / Android 9"
+    },
+    "dalvik_nexus_7": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 5.1.1; Nexus 7 Build/LMY47V)",
+        "str": "Asus Nexus 7 / Android 5.1.1 / Android 5.1.1"
+    },
+    "dalvik_lenovo_tab": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 8.1.0; Lenovo TAB4 10 Build/OPM1.171019.026)",
+        "str": "Lenovo TAB4 10 / Android 8.1.0 / Android 8.1.0"
+    },
+    "dalvik_pixel_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Dalvik/2.1.0 (Linux; U; Android 14; Pixel Tablet Build/UP1A.231105.003)",
+        "str": "Pixel Tablet / Android 14 / Android 14"
+    },
     "samsung_wave_ii": {
         "is_bot": false,
         "is_mobile": true,

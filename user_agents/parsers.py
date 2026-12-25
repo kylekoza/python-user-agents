@@ -1,3 +1,4 @@
+import re
 from collections import namedtuple
 
 from ua_parser import user_agent_parser
@@ -52,6 +53,13 @@ TABLET_DEVICE_FAMILIES = (
 
 TABLET_DEVICE_BRANDS = (
     'Generic_Android_Tablet',
+)
+
+# Tablet names, used when nothing else tells phones and tablets apart
+ANDROID_TABLET_PATTERN = re.compile(
+    r'\b(?:SM-[TPX]\d|GT-P\d|KF[A-Z]{2,}|Nexus (?:7|9|10)\b|Pixel (?:C\b|Tablet))'
+    r'|tab|pad(?!fone)',
+    re.IGNORECASE
 )
 
 TOUCH_CAPABLE_OS_FAMILIES = (
@@ -157,6 +165,10 @@ class UserAgent(object):
         return unicode(str(self))
 
     def _is_android_tablet(self):
+        # Android apps using the default user agent never include "Mobile".
+        # Most of them run on phones, so only trust known tablet names
+        if self.ua_string.startswith('Dalvik/'):
+            return ANDROID_TABLET_PATTERN.search(self.device.family) is not None
         # Newer Android tablets don't have "Mobile" in their user agent string,
         # older ones like Galaxy Tab still have "Mobile" though they're not
         return ('Mobile Safari' not in self.ua_string and
